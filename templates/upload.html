@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Internship</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+
+            /* Background Image */
+            background: url("/static/dashboard_bg.jpg") no-repeat center center fixed;
+            background-size: cover;
+            height: 100vh;
+            color: white;
+        }
+
+        /* Dark overlay */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.65);
+            z-index: -1;
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            width: 400px;
+            margin: 70px auto;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.75);
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.8);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0 15px 0;
+            border-radius: 6px;
+            border: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: linear-gradient(45deg, #007BFF, #00c6ff);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            background: linear-gradient(45deg, #0056b3, #0096c7);
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #00c6ff;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Upload Internship</h2>
+
+<form method="POST" action="/upload">
+    Role: <input type="text" name="role" required><br><br>
+    Location: <input type="text" name="location" required><br><br>
+    Stipend: <input type="text" name="stipend" required><br><br>
+    Duration: <input type="text" name="duration" required><br><br>
+    Skills: <input type="text" name="skills" required><br><br>
+
+    Internship Type:
+    <select name="internship_type" required>
+        <option value="">Select Type</option>
+        <option value="private">Private</option>
+        <option value="government">Government</option>
+    </select>
+
+    <button type="submit">Upload</button>
+</form>
+
+<a href="/dashboard">Back</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internship Recommendation</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+
+            /* Background Image */
+            background: url("/static/dashboard_bg.jpeg") no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            color: white;
+        }
+
+        /* Dark overlay */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.65);
+            z-index: -1;
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            width: 60%;
+            margin: 60px auto;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.75);
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.8);
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+
+        input, select {
+            width: 80%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 6px;
+            border: none;
+        }
+
+        button {
+            padding: 10px 25px;
+            background: linear-gradient(45deg, #007BFF, #00c6ff);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            background: linear-gradient(45deg, #0056b3, #0096c7);
+        }
+
+        .table-box {
+            margin-top: 25px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 8px 18px;
+            background: linear-gradient(45deg, #28a745, #4cd964);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            background: linear-gradient(45deg, #1e7e34, #34c759);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Internship Recommendation</h2>
+
+    <form method="POST">
+        <input type="text" name="skills"
+               placeholder="Enter your skills (comma separated)"
+               required><br>
+
+        <input type="text" name="location"
+               placeholder="Preferred Location"
+               required><br>
+
+        <select name="internship_type" required>
+            <option value="">Select Internship Type</option>
+            <option value="Private">Private</option>
+            <option value="Government">Government</option>
+            
+        </select><br><br>
+
+        <button type="submit">Get Recommendation</button>
+    </form>
+
+    {% if tables %}
+        <div class="table-box">
+            {{ tables|safe }}
+        </div>
+    {% endif %}
+
+    {% if gap %}
+        <h3 style="color:red;">{{ gap }}</h3>
+    {% endif %}
+
+    <br>
+    <a href="/dashboard" class="btn">Back to Dashboard</a>
+
+</div>
+
+</body>
+</html>

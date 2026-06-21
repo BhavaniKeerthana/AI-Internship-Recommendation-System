@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+</head>
+<body>
+
+<h2>Admin Panel - Pending Internships</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>ID</th>
+        <th>Company</th>
+        <th>Role</th>
+        <th>Location</th>
+        <th>Stipend</th>
+        <th>Action</th>
+    </tr>
+
+    {% for row in data %}
+    <tr>
+        <td>{{ row[0] }}</td>  <!-- id -->
+        <td>{{ row[1] }}</td>  <!-- company -->
+        <td>{{ row[2] }}</td>  <!-- role -->
+        <td>{{ row[3] }}</td>  <!-- location -->
+        <td>{{ row[4] }}</td>  <!-- stipend -->
+        <td>
+            <a href="/approve/{{ row[0] }}">Approve</a>
+        </td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+<br>
+<a href="/dashboard">Back to Dashboard</a>
+
+</body>
+</html>

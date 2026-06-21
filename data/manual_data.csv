@@ -1,0 +1,51 @@
+Company Name,Role,Location,Stipend,Duration,Skills,Internship Type,Source
+Zoho Corporation,Software Developer Intern,Chennai,"₹ 15,000 /month",6 Months,"Java, C++, Problem Solving",Private,Official Careers Page
+Freshworks,Product Development Intern,Chennai,"₹ 20,000 /month",6 Months,"Python, APIs, SQL",Private,Official Careers Page
+Chargebee,Backend Intern,Chennai,"₹ 18,000 /month",4 Months,"Node.js, REST API, MongoDB",Private,Official Careers Page
+TCS,IT Intern,Chennai,"₹ 10,000 /month",3 Months,"Java, SQL",Private,Company Portal
+Cognizant,Software Testing Intern,Chennai,"₹ 12,000 /month",3 Months,"Manual Testing, Selenium",Private,Company Portal
+Virtusa,Data Analyst Intern,Chennai,"₹ 15,000 /month",4 Months,"Python, Excel, Power BI",Private,Company Portal
+Infosys,Web Development Intern,Chennai,"₹ 12,000 /month",3 Months,"HTML, CSS, JavaScript",Private,Company Portal
+HCLTech,Cloud Intern,Chennai,"₹ 18,000 /month",6 Months,"AWS, DevOps Basics",Private,Company Portal
+ISRO,Engineering Intern,Chennai,Unpaid,2 Months,"MATLAB, Aerospace Basics",Government,Official Government Portal
+DRDO,Research Intern,Chennai,"₹ 8,000 /month",2 Months,"Electronics, Mechanical",Government,Official Government Portal
+Google India,Software Engineering Intern,Bangalore,"₹ 80,000 /month",6 Months,"Data Structures, Python, Algorithms",Private,Official Careers Page
+Microsoft India,Cloud Solutions Intern,Bangalore,"₹ 75,000 /month",6 Months,"Azure, C#, Cloud Basics",Private,Official Careers Page
+Flipkart,Data Science Intern,Bangalore,"₹ 50,000 /month",6 Months,"Python, ML, SQL",Private,Official Careers Page
+Wipro,IT Intern,Bangalore,"₹ 12,000 /month",3 Months,"Java, Networking",Private,Company Portal
+Accenture,Technology Intern,Bangalore,"₹ 15,000 /month",3 Months,"Full Stack, SQL",Private,Company Portal
+Capgemini,QA Intern,Bangalore,"₹ 10,000 /month",3 Months,"Testing, Selenium",Private,Company Portal
+IBM India,AI Intern,Bangalore,"₹ 40,000 /month",6 Months,"Machine Learning, Python",Private,Official Careers Page
+SAP Labs,Developer Intern,Bangalore,"₹ 45,000 /month",6 Months,"Java, SAP Basics",Private,Official Careers Page
+ISRO,Engineering Intern,Bangalore,Unpaid,2 Months,"Space Research Basics",Government,Official Government Portal
+NITI Aayog,Policy Research Intern,Bangalore,Unpaid,3 Months,"Policy Analysis, Research",Government,Official Government Portal
+Amazon India,Software Dev Intern,Hyderabad,"₹ 70,000 /month",6 Months,"Java, Data Structures",Private,Official Careers Page
+Deloitte,Analytics Intern,Hyderabad,"₹ 25,000 /month",3 Months,"Excel, SQL, Data Analytics",Private,Official Careers Page
+Tech Mahindra,IT Intern,Hyderabad,"₹ 10,000 /month",3 Months,"Java, Networking",Private,Company Portal
+Oracle India,Cloud Intern,Hyderabad,"₹ 45,000 /month",6 Months,"Oracle Cloud, SQL",Private,Official Careers Page
+Cyient,Engineering Intern,Hyderabad,"₹ 12,000 /month",4 Months,"CAD, Mechanical Basics",Private,Company Portal
+Infosys,Python Intern,Hyderabad,"₹ 12,000 /month",3 Months,"Python, Flask",Private,Company Portal
+HSBC,Finance Intern,Hyderabad,"₹ 30,000 /month",6 Months,"Finance, Excel",Private,Official Careers Page
+ValueLabs,Full Stack Intern,Hyderabad,"₹ 15,000 /month",4 Months,"React, Node.js",Private,Company Portal
+DRDO,Defence Research Intern,Hyderabad,"₹ 8,000 /month",2 Months,"Electronics",Government,Official Government Portal
+MyGov,Content Intern,Hyderabad,Unpaid,2 Months,"Content Writing",Government,Official Government Portal
+Tata Consultancy Services,Software Intern,Mumbai,"₹ 10,000 /month",3 Months,"Java, SQL",Private,Company Portal
+JPMorgan Chase,Finance Intern,Mumbai,"₹ 60,000 /month",6 Months,"Finance, Risk Analysis",Private,Official Careers Page
+L&T,Engineering Intern,Mumbai,"₹ 15,000 /month",4 Months,"Civil, AutoCAD",Private,Company Portal
+Reliance Industries,Data Analyst Intern,Mumbai,"₹ 20,000 /month",3 Months,"Python, Excel",Private,Company Portal
+Mahindra Group,Mechanical Intern,Mumbai,"₹ 12,000 /month",3 Months,"Mechanical Basics",Private,Company Portal
+HDFC Bank,Banking Intern,Mumbai,"₹ 18,000 /month",3 Months,"Banking Operations",Private,Official Careers Page
+Tata Power,Electrical Intern,Mumbai,"₹ 12,000 /month",3 Months,"Electrical Basics",Private,Company Portal
+WNS Global,Analytics Intern,Mumbai,"₹ 15,000 /month",3 Months,"Analytics, Excel",Private,Company Portal
+PM Internship Scheme,Policy Intern,Mumbai,"₹ 10,000 /month",2 Months,"Public Policy",Government,Official Government Portal
+ISRO,Engineering Intern,Mumbai,Unpaid,2 Months,"Aerospace Basics",Government,Official Government Portal
+Paytm,Software Intern,Delhi,"₹ 25,000 /month",6 Months,"Java, APIs",Private,Official Careers Page
+Ola Electric,Product Intern,Delhi,"₹ 30,000 /month",6 Months,"Product Analysis",Private,Official Careers Page
+Zomato,Data Intern,Delhi,"₹ 35,000 /month",6 Months,"Python, SQL",Private,Official Careers Page
+EY India,Audit Intern,Delhi,"₹ 20,000 /month",3 Months,"Accounting, Excel",Private,Official Careers Page
+KPMG India,Consulting Intern,Delhi,"₹ 25,000 /month",3 Months,"Business Analysis",Private,Official Careers Page
+Genpact,IT Intern,Delhi,"₹ 12,000 /month",3 Months,"Java, SQL",Private,Company Portal
+HCLTech,Cloud Intern,Delhi,"₹ 18,000 /month",6 Months,"AWS Basics",Private,Company Portal
+NIIT,Web Developer Intern,Delhi,"₹ 10,000 /month",3 Months,"HTML, CSS",Private,Company Portal
+NITI Aayog,Policy Research Intern,Delhi,Unpaid,3 Months,"Research, Policy Analysis",Government,Official Government Portal
+MyGov,Social Media Intern,Delhi,Unpaid,2 Months,"Content Writing",Government,Official Government Portal
